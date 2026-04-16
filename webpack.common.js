@@ -1,5 +1,6 @@
 import path from "node:path";
 import HtmlWebpackPlugin from "html-webpack-plugin";
+import Dotenv from "dotenv-webpack";
 
 export default {
     entry: {
@@ -9,6 +10,7 @@ export default {
         new HtmlWebpackPlugin({
             template: "./src/template.html",
         }),
+        new Dotenv(),
     ],
     output: {
         filename: "main.js",
