@@ -1,19 +1,21 @@
 @font-face {
-    font-family: 'Press Start 2P';
-    src: url('../fonts/PressStart2P-Regular.woff2') format('woff2'),
-        url('../fonts/PressStart2P-Regular.woff') format('woff');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
+  font-family: "Share Tech Mono";
+  src:
+    url("../fonts/ShareTechMono-Regular.woff2") format("woff2"),
+    url("../fonts/ShareTechMono-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
-    font-family: 'Share Tech Mono';
-    src: url('../fonts/ShareTechMono-Regular.woff2') format('woff2'),
-        url('../fonts/ShareTechMono-Regular.woff') format('woff');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
+  font-family: "VT323";
+  src:
+    url("../fonts/VT323-Regular.woff2") format("woff2"),
+    url("../fonts/VT323-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }
 /*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
 
@@ -497,4 +499,143 @@ html {
 *::before,
 *::after {
   box-sizing: inherit;
+}
+
+:root {
+  --bg-terminal: #050505;
+  --phosphor-primary: #1aff80;
+  --phosphor-dim: #0a5c2d;
+  --phosphor-glow: rgba(26, 255, 128, 0.4);
+  --main-font-size: clamp(1.6rem, 2.5vw, 3rem);
+}
+
+body {
+  background-color: var(--bg-terminal);
+  color: var(--phosphor-primary);
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: var(--main-font-size);
+  font-family: "Share Tech Mono", sans-serif;
+  text-transform: uppercase;
+  text-shadow: 0px 0px 4px rgba(0, 255, 0, 0.7);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+
+.main__header {
+  display: flex;
+  flex-direction: column;
+  align-self: normal;
+  gap: 40px;
+}
+
+.main__input-wrapper {
+  width: 50%;
+  position: relative;
+}
+
+.main__header-search {
+  width: 100%;
+  appearance: none;
+  background-color: transparent;
+  border: 3px solid var(--phosphor-primary);
+  color: var(--phosphor-primary);
+  padding: 5px 10px;
+}
+
+.main__header-search::placeholder {
+  color: var(--phosphor-primary);
+}
+
+.main__header-submit {
+  position: absolute;
+  top: 50%;
+  right: 5px;
+  z-index: 10;
+  transform: translateY(-50%);
+  background-color: var(--bg-terminal);
+  background-image: url("../img/magnify.svg");
+  background-size: contain;
+  background-position: center;
+  border: none;
+  width: 40px;
+  aspect-ratio: 1 / 1;
+  cursor: pointer;
+}
+
+.main__header-search:focus {
+  outline: none;
+  box-shadow: 0 0 10px var(--phosphor-primary);
+}
+
+.main__header-location {
+  font-family: "VT323";
+  font-size: clamp(2rem, 10vw, 15rem);
+}
+
+.main__current {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+
+
+.main__current-container {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.main__current-container:nth-of-type(2) p {
+  width: 100%;
+  display: flex;
+}
+
+.main__current span {
+  margin-left: auto;
+}
+
+.main__current-container:nth-of-type(1) {
+  align-items: center;
+}
+
+.main__current-temp {
+  font-family: 'VT323', sans-serif;
+  font-size: clamp(7rem, 15vw, 20rem);
+}
+
+
+.main__cards {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.main__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 8px;
+  border: 3px dashed var(--phosphor-primary);
+}
+
+.main__card-title {
+  font-weight: 700;
+}
+
+.main__card-temp {
+  font-size: clamp(1.6rem, 1.8vw, 2.4rem);
 }

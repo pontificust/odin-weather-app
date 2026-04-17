@@ -8,14 +8,16 @@
   <body>
     <main class="main">
       <section class="main__header">
-        <div class="main-header__row">
+        <div class="main__header-row">
           <form action="#">
-            <input type="text" class="search" name="location" />
-            <button class="button">find</button>
+            <div class="main__input-wrapper">
+              <input placeholder="[SCAN-REGION]" type="text" class="main__header-search" name="location" />
+              <button class="main__header-submit"></button>
+            </div>
           </form>
         </div>
-        <div class="main-header__row">
-          <h1 class="main-header__location">mojave outpost</h1>
+        <div class="main__header-row">
+          <h1 class="main__header-location">mojave outpost</h1>
         </div>
       </section>
       <section class="main__current">
@@ -24,58 +26,58 @@
           <p class="main__current-desc">clear/high radiation</p>
         </div>
         <div class="main__current-container">
-          <p class="main__current-info">humidity 14%</p>
-          <p class="main__current-info">wind velocity 10 mph</p>
-          <p class="main__current-info">rad levels uv</p>
-          <p class="main__current-info">uv index 11</p>
+          <p class="main__current-info">humidity<span>14%</span></p>
+          <p class="main__current-info">wind<span>10 mph</span></p>
+          <p class="main__current-info">rad levels<span>uv</span></p>
+          <p class="main__current-info">uv index<span>11</span></p>
         </div>
       </section>
       <section class="main__days">
         <ul class="main__cards">
           <li class="main__card">
-            <h3 class="main__card-title">monday</h3>
+            <h3 class="main__card-title">mon</h3>
             <img
               src="./assets/img/lightning.png"
               alt="weather icon"
               class="main__card-img"
             />
-            <p class="main__card-temp">110°</p>
+            <p class="main__card-temp">110° / 85°</p>
           </li>
           <li class="main__card">
-            <h3 class="main__card-title">tuesday</h3>
+            <h3 class="main__card-title">tue</h3>
             <img
               src="./assets/img/lightning.png"
               alt="weather icon"
               class="main__card-img"
             />
-            <p class="main__card-temp">110°</p>
+            <p class="main__card-temp">110° / 85°</p>
           </li>
           <li class="main__card">
-            <h3 class="main__card-title">wednesday</h3>
+            <h3 class="main__card-title">wed</h3>
             <img
               src="./assets/img/lightning.png"
               alt="weather icon"
               class="main__card-img"
             />
-            <p class="main__card-temp">110°</p>
+            <p class="main__card-temp">110° / 85°</p>
           </li>
           <li class="main__card">
-            <h3 class="main__card-title">thursday</h3>
+            <h3 class="main__card-title">thu</h3>
             <img
               src="./assets/img/lightning.png"
               alt="weather icon"
               class="main__card-img"
             />
-            <p class="main__card-temp">110°</p>
+            <p class="main__card-temp">110° / 85°</p>
           </li>
           <li class="main__card">
-            <h3 class="main__card-title">friday</h3>
+            <h3 class="main__card-title">fri</h3>
             <img
               src="./assets/img/lightning.png"
               alt="weather icon"
               class="main__card-img"
             />
-            <p class="main__card-temp">110°</p>
+            <p class="main__card-temp">110° / 85°</p>
           </li>
         </ul>
       </section>
