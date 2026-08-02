@@ -8,5 +8,5 @@ export const getData = async (apiKey, location = "london") => {
         description,
         timezone
     } = await response.json();
-    console.log({ address, currentConditions, days, description, timezone});
+    return { address, currentConditions, days, description, timezone};
 };

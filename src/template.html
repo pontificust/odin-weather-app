@@ -22,14 +22,14 @@
       </section>
       <section class="main__current">
         <div class="main__current-container">
-          <p class="main__current-temp">118°F</p>
+          <p class="main__current-temp"><span>118</span>°F</p>
           <p class="main__current-desc">clear/high radiation</p>
         </div>
         <div class="main__current-container">
-          <p class="main__current-info">humidity<span>14%</span></p>
-          <p class="main__current-info">wind<span>10 mph</span></p>
-          <p class="main__current-info">rad levels<span>uv</span></p>
-          <p class="main__current-info">uv index<span>11</span></p>
+          <p class="main__current-info" data-id="humidity">humidity<span>14</span>%</p>
+          <p class="main__current-info" data-id="wind">wind<span>10</span>mph</p>
+          <p class="main__current-info" data-id="rad">rad levels<span>130</span></p>
+          <p class="main__current-info" data-id="uv">uv index<span>11</span></p>
         </div>
       </section>
       <section class="main__days">
@@ -37,47 +37,57 @@
           <li class="main__card">
             <h3 class="main__card-title">mon</h3>
             <img
-              src="./assets/img/lightning.png"
+              src="./assets/img/clear-day.png"
               alt="weather icon"
               class="main__card-img"
+              width="140"
+              height="140"
             />
-            <p class="main__card-temp">110° / 85°</p>
+            <p class="main__card-temp"><span data-id="max">110</span>° / <span data-id="min">85</span>°</p>
           </li>
           <li class="main__card">
             <h3 class="main__card-title">tue</h3>
             <img
-              src="./assets/img/lightning.png"
+              src="./assets/img/cloudy.png"
               alt="weather icon"
               class="main__card-img"
+              width="140"
+              height="140"
             />
-            <p class="main__card-temp">110° / 85°</p>
+            <p class="main__card-temp"><span data-id="max">110</span>° / <span data-id="min">85</span>°</p>
           </li>
           <li class="main__card">
             <h3 class="main__card-title">wed</h3>
             <img
-              src="./assets/img/lightning.png"
+              src="./assets/img/partly-cloudy-day.png"
               alt="weather icon"
               class="main__card-img"
+              width="140"
+              height="140"
             />
-            <p class="main__card-temp">110° / 85°</p>
+            <p class="main__card-temp"><span data-id="max">110</span>° / <span data-id="min">85</span>°</p>
           </li>
           <li class="main__card">
             <h3 class="main__card-title">thu</h3>
             <img
-              src="./assets/img/lightning.png"
+              src="./assets/img/clear-night.png"
               alt="weather icon"
               class="main__card-img"
+              width="140"
+              height="140"
             />
-            <p class="main__card-temp">110° / 85°</p>
+            <p class="main__card-temp"><span data-id="max">110</span>° / <span data-id="min">85</span>°</p>
           </li>
           <li class="main__card">
             <h3 class="main__card-title">fri</h3>
             <img
-              src="./assets/img/lightning.png"
+              src="./assets/img/rain.png"
               alt="weather icon"
               class="main__card-img"
+              width="140"
+              height="140"
             />
-            <p class="main__card-temp">110° / 85°</p>
+            <p class="main__card-temp"><span data-id="max">110</span>° / <span data-id="min">85</span>°</p>
           </li>
         </ul>
       </section>
