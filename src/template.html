@@ -14,6 +14,16 @@
               <input placeholder="[SCAN-REGION]" type="text" class="main__header-search" name="location" />
               <button class="main__header-submit"></button>
             </div>
+            <div class="main__units-wrapper">
+              <label for="f">
+                <input checked type="radio" id="f" value="f" name="unit">
+                °F
+              </label>
+              <label for="c">
+                <input type="radio" id="c" value="c" name="unit">
+                °C
+              </label>
+            </div>              
           </form>
         </div>
         <div class="main__header-row">
@@ -22,12 +32,12 @@
       </section>
       <section class="main__current">
         <div class="main__current-container">
-          <p class="main__current-temp"><span>118</span>°F</p>
+          <p class="main__current-temp"><span>118</span><span data-id="temp-unit">°F</span></p>
           <p class="main__current-desc">clear/high radiation</p>
         </div>
         <div class="main__current-container">
           <p class="main__current-info" data-id="humidity">humidity<span>14</span>%</p>
-          <p class="main__current-info" data-id="wind">wind<span>10</span>mph</p>
+          <p class="main__current-info" data-id="wind">wind<span>10</span> <span>mph</span></p>
           <p class="main__current-info" data-id="rad">rad levels<span>130</span></p>
           <p class="main__current-info" data-id="uv">uv index<span>11</span></p>
         </div>

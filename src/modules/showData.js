@@ -7,12 +7,10 @@ export const showData = ({ address, currentConditions, days, description, timezo
     const currentUV = document.querySelector('[data-id="uv"] span');
     const dayCards = document.querySelectorAll('.main__card');
 
-
     const {temp, windspeed, uvindex, solarradiation, humidity} = currentConditions;
     days.forEach((val, idx) => {
         if(idx !== 0 && idx <= 5){
             const { datetime, tempmax, tempmin, icon } = val;
-            console.log(icon)
             const dayName = dayCards[idx - 1].querySelector('.main__card-title');
             const dayPic = dayCards[idx - 1].querySelector('.main__card-img');
             const dayTempMax = dayCards[idx - 1].querySelector('[data-id="max"]');
