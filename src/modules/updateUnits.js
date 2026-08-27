@@ -2,9 +2,7 @@ export const updateUnits = (tempUnit) => {
   const tempUnitElem = document.querySelector(
     ".main__current-temp span",
   ).nextElementSibling;
-  const windUnitElem = document.querySelector(
-    '[data-id="wind-unit"]',
-  );
+  const windUnitElem = document.querySelector('[data-id="wind-unit"]');
 
   tempUnitElem.textContent = `°${tempUnit}`;
   windUnitElem.textContent = tempUnit === "f" ? " mph" : " kmh";

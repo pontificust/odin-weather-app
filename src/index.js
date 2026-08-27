@@ -9,6 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
   let currentTempUnits = "f";
   let currentUnitGroup = "us";
   const inputTempUnit = document.querySelector(".header__units-wrapper");
+  const cog = document.querySelector(".cog__wrapper");
 
   document.addEventListener("submit", async (e) => {
     try {
@@ -16,17 +17,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const { location } = Object.fromEntries(new FormData(e.target));
       manageSearchField(true);
+      cog.classList.add("active");
       const data = await getData(
         process.env.WEATHER_KEY,
         location,
         currentUnitGroup,
       );
-      setTimeout(() => {
-        showData(data, manageSearchField);
-      }, 1000);
+      showData(data, manageSearchField);
+      cog.classList.remove("active");
       updateUnits(currentTempUnits);
     } catch (error) {
       manageSearchField(false);
+      cog.classList.remove("active");
 
       alert("Error: Location not found. Please try again.");
       console.error(error);
@@ -35,9 +37,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   inputTempUnit.addEventListener("change", (e) => {
     if (e.target.checked && currentTempUnits !== e.target.value) {
-    e.target.parentNode.classList.add("checked");
-    e.target.parentNode.previousElementSibling?.classList.remove("checked");
-    e.target.parentNode.nextElementSibling?.classList.remove("checked");
+      e.target.parentNode.classList.add("checked");
+      e.target.parentNode.previousElementSibling?.classList.remove("checked");
+      e.target.parentNode.nextElementSibling?.classList.remove("checked");
       currentTempUnits = e.target.value;
       currentUnitGroup = currentTempUnits === "f" ? "us" : "metric";
       updateData(currentTempUnits);

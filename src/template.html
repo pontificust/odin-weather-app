@@ -7,32 +7,32 @@
   </head>
   <body>
     <header class="header">
-        <form class="header__form" action="#">
-          <div class="header__input-wrapper">
-            <input
-              placeholder="[SCAN-REGION]"
-              type="text"
-              class="header__search"
-              name="location"
-            />
-            <button class="header__submit"></button>
-          </div>
-          <div class="header__units-wrapper">
-            <label for="f" class="header__units-label checked">
-              <input checked type="radio" id="f" value="f" name="unit"/>
-              °F
-            </label>
-            <label for="c" class="header__units-label">
-              <input type="radio" id="c" value="c" name="unit" />
-              °C
-            </label>
-          </div>
-        </form>
+      <form class="header__form" action="#">
+        <div class="header__input-wrapper">
+          <input
+            placeholder="[SCAN-REGION]"
+            type="text"
+            class="header__search"
+            name="location"
+          />
+          <button class="header__submit"></button>
+        </div>
+        <div class="header__units-wrapper">
+          <label for="f" class="header__units-label checked">
+            <input checked type="radio" id="f" value="f" name="unit" />
+            °F
+          </label>
+          <label for="c" class="header__units-label">
+            <input type="radio" id="c" value="c" name="unit" />
+            °C
+          </label>
+        </div>
+      </form>
     </header>
     <main class="main">
       <section class="main__current">
         <div class="main__title-container">
-        <h1 class="main__title-location">mojave outpost</h1>
+          <h1 class="main__title-location">mojave outpost</h1>
         </div>
         <div class="main__info-container">
           <div class="main__current-container">
@@ -46,12 +46,18 @@
               humidity <span><span>14</span> %</span>
             </p>
             <p class="main__current-info" data-id="wind">
-              wind <span><span data-id="wind-data">10</span> <span data-id="wind-unit">mph</span></span>
+              wind
+              <span
+                ><span data-id="wind-data">10</span>
+                <span data-id="wind-unit">mph</span></span
+              >
             </p>
             <p class="main__current-info" data-id="rad">
               rad levels<span>130</span>
             </p>
-            <p class="main__current-info" data-id="uv">uv index<span>11</span></p>
+            <p class="main__current-info" data-id="uv">
+              uv index<span>11</span>
+            </p>
           </div>
         </div>
       </section>
@@ -124,6 +130,23 @@
           </li>
         </ul>
       </section>
+      <div class="cog__wrapper">
+        <?xml version="1.0" encoding="utf-8"?>
+        <!-- License: PD. Made by stephenhutchings: https://github.com/stephenhutchings/microns -->
+        <svg
+          class="spinning-cog"
+          fill="#1aff80"
+          width="800px"
+          height="800px"
+          viewBox="0 -12 536 536"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <title>cog</title>
+          <path
+            d="M199 376L112 402 64 318 131 256 64 194 112 110 199 136 220 48 316 48 337 136 424 110 472 194 405 256 472 318 424 402 337 376 316 464 220 464 199 376ZM269 320Q296 320 314 301 331 282 331 254 331 227 313 210 295 192 269 192 241 192 223 210 204 228 204 256 204 283 223 302 241 320 269 320Z"
+          />
+        </svg>
+      </div>
     </main>
   </body>
 </html>
