@@ -8,7 +8,7 @@ import { manageSearchField } from "./modules/manageSearchField.js";
 document.addEventListener("DOMContentLoaded", () => {
   let currentTempUnits = "f";
   let currentUnitGroup = "us";
-  const inputTempUnit = document.querySelector(".main__units-wrapper");
+  const inputTempUnit = document.querySelector(".header__units-wrapper");
 
   document.addEventListener("submit", async (e) => {
     try {
@@ -35,6 +35,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   inputTempUnit.addEventListener("change", (e) => {
     if (e.target.checked && currentTempUnits !== e.target.value) {
+    e.target.parentNode.classList.add("checked");
+    e.target.parentNode.previousElementSibling?.classList.remove("checked");
+    e.target.parentNode.nextElementSibling?.classList.remove("checked");
       currentTempUnits = e.target.value;
       currentUnitGroup = currentTempUnits === "f" ? "us" : "metric";
       updateData(currentTempUnits);

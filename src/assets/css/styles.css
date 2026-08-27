@@ -531,19 +531,16 @@ body {
   gap: 80px;
 }
 
-.main__header {
-  display: flex;
-  flex-direction: column;
-  align-self: normal;
-  gap: 40px;
+.header {
+  width: 50%;
 }
 
-.main__input-wrapper {
-  width: 50%;
+.header__input-wrapper {
+  width: 100%;
   position: relative;
 }
 
-.main__header-search {
+.header__search {
   width: 100%;
   appearance: none;
   background-color: transparent;
@@ -552,11 +549,11 @@ body {
   padding: 5px 10px;
 }
 
-.main__header-search::placeholder {
+.header__search::placeholder {
   color: var(--phosphor-primary);
 }
 
-.main__header-submit {
+.header__submit {
   position: absolute;
   top: 50%;
   right: 5px;
@@ -572,17 +569,56 @@ body {
   cursor: pointer;
 }
 
-.main__header-search:focus {
+.header__search:focus {
   outline: none;
   box-shadow: 0 0 10px var(--phosphor-primary);
 }
 
-.main__header-location {
+input[type="radio"] {
+  appearance: none;
+  background-color: transparent;
+}
+
+
+.header__form {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__units-wrapper {
+  display: flex;
+  gap: 10px;
+}
+
+.header__units-label{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.checked {
+  opacity: 1;
+}
+
+.main__title-location {
   font-family: "VT323";
   font-size: clamp(2rem, 10vw, 15rem);
 }
 
 .main__current {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main__info-container {
   width: 100%;
   display: flex;
   justify-content: space-between;
@@ -618,6 +654,8 @@ body {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
   gap: 20px;
 }
 

@@ -1,5 +1,5 @@
 export const manageSearchField = (isDisabled) => {
-  const inputSearch = document.querySelector(".main__header-search");
+  const inputSearch = document.querySelector(".header__search");
   if (isDisabled) {
     inputSearch.disabled = true;
     inputSearch.value = "";

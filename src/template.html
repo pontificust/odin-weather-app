@@ -6,53 +6,53 @@
     <title>Weather App</title>
   </head>
   <body>
+    <header class="header">
+        <form class="header__form" action="#">
+          <div class="header__input-wrapper">
+            <input
+              placeholder="[SCAN-REGION]"
+              type="text"
+              class="header__search"
+              name="location"
+            />
+            <button class="header__submit"></button>
+          </div>
+          <div class="header__units-wrapper">
+            <label for="f" class="header__units-label checked">
+              <input checked type="radio" id="f" value="f" name="unit"/>
+              °F
+            </label>
+            <label for="c" class="header__units-label">
+              <input type="radio" id="c" value="c" name="unit" />
+              °C
+            </label>
+          </div>
+        </form>
+    </header>
     <main class="main">
-      <section class="main__header">
-        <div class="main__header-row">
-          <form action="#">
-            <div class="main__input-wrapper">
-              <input
-                placeholder="[SCAN-REGION]"
-                type="text"
-                class="main__header-search"
-                name="location"
-              />
-              <button class="main__header-submit"></button>
-            </div>
-            <div class="main__units-wrapper">
-              <label for="f">
-                <input checked type="radio" id="f" value="f" name="unit" />
-                °F
-              </label>
-              <label for="c">
-                <input type="radio" id="c" value="c" name="unit" />
-                °C
-              </label>
-            </div>
-          </form>
-        </div>
-        <div class="main__header-row">
-          <h1 class="main__header-location">mojave outpost</h1>
-        </div>
-      </section>
       <section class="main__current">
-        <div class="main__current-container">
-          <p class="main__current-temp">
-            <span>118</span><span data-id="temp-unit">°F</span>
-          </p>
-          <p class="main__current-desc">clear/high radiation</p>
+        <div class="main__title-container">
+        <h1 class="main__title-location">mojave outpost</h1>
         </div>
-        <div class="main__current-container">
-          <p class="main__current-info" data-id="humidity">
-            humidity<span>14</span>%
-          </p>
-          <p class="main__current-info" data-id="wind">
-            wind<span>10</span> <span>mph</span>
-          </p>
-          <p class="main__current-info" data-id="rad">
-            rad levels<span>130</span>
-          </p>
-          <p class="main__current-info" data-id="uv">uv index<span>11</span></p>
+        <div class="main__info-container">
+          <div class="main__current-container">
+            <p class="main__current-temp">
+              <span>118</span><span data-id="temp-unit">°F</span>
+            </p>
+            <p class="main__current-desc">clear/high radiation</p>
+          </div>
+          <div class="main__current-container">
+            <p class="main__current-info" data-id="humidity">
+              humidity <span><span>14</span> %</span>
+            </p>
+            <p class="main__current-info" data-id="wind">
+              wind <span><span data-id="wind-data">10</span> <span data-id="wind-unit">mph</span></span>
+            </p>
+            <p class="main__current-info" data-id="rad">
+              rad levels<span>130</span>
+            </p>
+            <p class="main__current-info" data-id="uv">uv index<span>11</span></p>
+          </div>
         </div>
       </section>
       <section class="main__days">

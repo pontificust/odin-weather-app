@@ -2,8 +2,9 @@ import { updateUnits } from "./updateUnits.js";
 
 export const updateData = (tempUnit) => {
   const currentTemp = document.querySelector(".main__current-temp span");
-  const currentWind = document.querySelector('[data-id="wind"] span');
+  const currentWind = document.querySelector('[data-id="wind-data"]');
   const dayCards = document.querySelectorAll(".main__card");
+  console.log(currentTemp, currentWind, dayCards);
 
   const toCelsius = (tempInFahr) => {
     return ((tempInFahr - 32) * 5) / 9;
