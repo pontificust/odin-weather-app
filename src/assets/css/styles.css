@@ -589,7 +589,6 @@ body {
   align-items: end;
 }
 
-
 .main__current-container {
   width: 45%;
   display: flex;
@@ -611,10 +610,9 @@ body {
 }
 
 .main__current-temp {
-  font-family: 'VT323', sans-serif;
+  font-family: "VT323", sans-serif;
   font-size: clamp(7rem, 15vw, 20rem);
 }
-
 
 .main__cards {
   list-style: none;
